@@ -22,7 +22,7 @@ const navBarList = [
 
 export const Navbar = () => {
   return (
-    <nav className='bg-pink-500 m-3 rounded-lg'>
+    <nav className='bg-purple-400 m-3 rounded-lg'>
         <div className='p-5 flex justify-between'>
             <a href='/home' className=''>My E-commerce</a>
             <ul className='flex'>

@@ -2,6 +2,6 @@ import React from 'react'
 
 export const ItemListContainer = () => {
   return (
-    <div className='bg-white rounded-md border-2 w-48 text-center absolute right-0 m-5'>ItemListContainer</div>
+    <div className='bg-purple-400 p-3 rounded-lg w-48 text-center absolute right-0 mx-5 text-white'>ItemListContainer</div>
   )
 }
